@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página 1</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li>Botão 1</li>
+            <li>Botão 2</li>
+            <li>Botão 3</li>
+            <li>Botão 4</li>
+            <li>Botão 5</li>
+        </ul>
+
+        <div class="switch-wrapper" id="themeSwitch">
+            <div class="switch-btn" id="switchBtn">
+                <div class="toggle"></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card" onclick="openModal()">Abrir Formulário</div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2>Formulário</h2>
+
+            <div id="formArea">
+                <div class="form-grid">
+                    <input type="text" id="nome" placeholder="Nome">
+                    <input type="text" id="endereco" placeholder="Endereço">
+                    <input type="text" id="telefone" placeholder="Telefone">
+                    <input type="text" id="cpf" placeholder="CPF">
+                    <input type="number" id="idade" placeholder="Idade">
+                    <input type="text" id="rg" placeholder="RG">
+                </div>
+
+                <button class="btn" onclick="salvarDados()">Enviar</button>
+            </div>
+
+
+
+            <button class="btn close-btn" onclick="closeModal()">Fechar</button>
+        </div>
+    </div>
+
+    <footer>© 2025 - Marcelo Domingos</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

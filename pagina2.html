@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li>Botão 1</li>
+            <li>Botão 2</li>
+            <li>Botão 3</li>
+            <li>Botão 4</li>
+            <li>Botão 5</li>
+        </ul>
+
+        <div class="switch-wrapper" id="themeSwitch">
+            <div class="switch-btn" id="switchBtn">
+                <div class="toggle"></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+
+        <button class="btn" onclick="openModal()">Mostrar Dados</button>
+        <button class="btn" onclick="voltar()">Voltar para Página 1</button>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2>Dados Salvos</h2>
+
+            <div class="result-grid" id="resultado"></div>
+
+            <button class="btn close-btn" onclick="closeModal()">Fechar</button>
+        </div>
+    </div>
+
+    <footer>© 2025 - Marcelo Domingos</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
